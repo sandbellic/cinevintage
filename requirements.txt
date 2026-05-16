@@ -1,0 +1,8 @@
+pandas
+numpy
+streamlit
+scikit-learn
+wikipedia-api
+requests
+deep_translator
+typing
